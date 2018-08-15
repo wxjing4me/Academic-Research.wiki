@@ -66,17 +66,17 @@
 
 * Marginalized Denoising Autoencoders for Domain Adaptation (ICML 2012) [[pdf]]() [[note]]()
 
-* Domain-Adversarial Neural Networks (2014) [[pdf]]() [[note]]()
+* Domain-Adversarial Neural Networks (2014) [[pdf]](https://arxiv.org/pdf/1412.4446.pdf) [[note]]()
 
 * A Novel Class Noise Estimation Method and Application in Classification (CIKM 2015) [[pdf]]() [[note]]()
 
-* Domain-Adversarial Training of Neural Networks (Journal of Machine Learning Research 2016) [[pdf]]() [[note]]()
+* Domain-Adversarial Training of Neural Networks (Journal of Machine Learning Research 2016) [[pdf]](http://jmlr.org/papers/volume17/15-239/15-239.pdf) [[note]]()
 
 * A Domain Adaptation Regularization for Denoising Autoencoders (ACL 2016) [[pdf]](http://aclweb.org/anthology/P/P16/P16-2005.pdf) [[note]]()
 
 * 基于深度表示学习和高斯过程迁移学习的情感分析方法 (中文信息学报 2017) [[pdf]]() [[note]]()
 
-* Neural Structural Correspondence Learning for Domain Adaptation (CoNLL 2017) [[pdf]]() [[note]]()
+* Neural Structural Correspondence Learning for Domain Adaptation (CoNLL 2017) [[pdf]](https://www.aclweb.org/anthology/K/K17/K17-1040.pdf) [[note]]()
 
 * Adversarial Training Methods for Semi-Supervised Text Classification (ICLR 2017) [[pdf]]() [[note]]()
 
@@ -92,9 +92,9 @@
 
 ### Cross-Domain Image Classification
 
-* Asymmetric Transfer Learning with Deep Gaussian Processes (ICML 2015)
+* Asymmetric Transfer Learning with Deep Gaussian Processes (ICML 2015) [[pdf]]() [[note]]()
 
-* Unsupervised Domain Adaptation with Residual Transfer Networks (NIPS 2016) [[pdf]]() [[note]]()
+* Unsupervised Domain Adaptation with Residual Transfer Networks (NIPS 2016) [[pdf]](https://arxiv.org/pdf/1602.04433.pdf) [[note]]()
 
 * Unpaired Image-to-Image Translation Using Cycle-Consistent Adversarial Networks (ICCV 2017) [[pdf]](https://arxiv.org/pdf/1703.10593.pdf) [[note]]()
 
