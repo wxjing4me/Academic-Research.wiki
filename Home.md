@@ -2,83 +2,106 @@
 
 ## Representation
 
-* [Distributed Representations of Words and Phrases and their Compositionality (NIPS 2013)]()
+* Distributed Representations of Words and Phrases and their Compositionality (NIPS 2013) [pdf](http://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf) [note]()
 
-* [Distributed Representations of Sentences and Documents (ICML 2014)]()
+* Distributed Representations of Sentences and Documents (ICML 2014)
 
 ## Sentiment Classification
 
 ### Survey
 
-* [Deep learning for sentiment analysis: successful approaches and future challenges (2015)]()
+* Survey on Product Review Sentiment Classification and Analysis Challenges (2013)
 
-* [A survey of multimodal sentiment analysis (2017)]()
+* Machine Learning and Lexicon Based Methods for Sentiment Classification: A Survey (2014)
 
-* [Like It or Not: A Survey of Twitter Sentiment Analysis Methods (2016)]()
+* Deep learning for sentiment analysis: successful approaches and future challenges (2015)
 
-* [A comprehensive survey for sentiment analysis tasks using machine learning techniques (2016)]()
+* Like It or Not: A Survey of Twitter Sentiment Analysis Methods (2016)
 
-* [Sentiment Analysis of Twitter Data : A Survey of Techniques (2016)]()
+* A comprehensive survey for sentiment analysis tasks using machine learning techniques (2016)
 
-* [A survey on opinion mining and sentiment analysis: Tasks, approaches and applications (2015)]()
+* Sentiment Analysis of Twitter Data : A Survey of Techniques (2016)
 
-* [Machine Learning and Lexicon Based Methods for Sentiment Classification: A Survey (2014)]()
+* A survey on opinion mining and sentiment analysis: Tasks, approaches and applications (2015)
 
-* [Survey on Product Review Sentiment Classification and Analysis Challenges (2013)]()
+* A survey of multimodal sentiment analysis (2017)
+
+
 
 ### Paper
 
-* [Baselines and Bigrams: Simple, Good Sentiment and Topic Classification (ACL 2012)]()
+* Baselines and Bigrams: Simple, Good Sentiment and Topic Classification (ACL 2012)
 
-* [Convolutional Neural Networks for Sentence Classification (EMNLP 2014)]()
+* Recursive deep models for semantic compositionality over a sentiment treebank (EMNLP 2013)
 
-* [Hierarchical Attention Networks for Document Classification (HLT-NAACL 2016)]()
+* Learning Semantic Representations of Users and Products for Document Level Sentiment Classification (ACL 2015)
 
-* [Neural Sentiment Classification with User and Product Attention (EMNLP 2016)]()
+* Convolutional Neural Networks for Sentence Classification (EMNLP 2014)
 
-* [Learning Semantic Representations of Users and Products for Document Level Sentiment Classification (ACL 2015)]()
+* Hierarchical Attention Networks for Document Classification (HLT-NAACL 2016)
 
+* Neural Sentiment Classification with User and Product Attention (EMNLP 2016)
 
-* [Recursive deep models for semantic compositionality over a sentiment treebank (EMNLP 2013)]()
+* Learning Structured Representation for Text Classification via Reinforcement Learning (AAAI 2018)
 
-* [Learning Structured Representation for Text Classification via Reinforcement Learning (AAAI 2018)]()
+## Aspect Level Sentiment Classification
+
+* Aspect Level Sentiment Classification with Deep Memory Network (EMNLP 2016)
+
+* Attention-based LSTM for Aspect-level Sentiment Classification (EMNLP 2016)
 
 ## Cross-Domain Sentiment Classification
 
 ### Survey
 
+* A Survey on Transfer Learning (IEEE 2010)
 
 ### Text
 
-* [Boosting for transfer learning (ICML 2007)]()
+* Boosting for transfer learning (ICML 2007)
 
-* [Domain-Adversarial Neural Networks (2014)]()
+* Domain-Adversarial Neural Networks (2014)
 
-* [Domain-Adversarial Training of Neural Networks (Journal of Machine Learning Research 2016)]()
+* A Novel Class Noise Estimation Method and Application in Classification (CIKM 2015)
 
-* [基于深度表示学习和高斯过程迁移学习的情感分析方法 (中文信息学报 2017)]()
+* Domain-Adversarial Training of Neural Networks (Journal of Machine Learning Research 2016)
 
-* [Neural Structural Correspondence Learning for Domain Adaptation (CoNLL 2017)]()
+* A Domain Adaptation Regularization for Denoising Autoencoders (ACL 2016)
 
-* [Adversarial Training Methods for Semi-Supervised Text Classification (ICLR 2017)]()
+* 基于深度表示学习和高斯过程迁移学习的情感分析方法 (中文信息学报 2017)
 
-* [Multinomial Adversarial Networks for Multi-Domain Text Classification (NAACL-HLT 2018)]()
+* Neural Structural Correspondence Learning for Domain Adaptation (CoNLL 2017)
 
-* [A Domain Adaptation Regularization for Denoising Autoencoders (ACL 2016)]()
+* Adversarial Training Methods for Semi-Supervised Text Classification (ICLR 2017)
 
-* [Cross-Domain Sentiment Classification with Target Domain Specific Information (ACL 2018)]()
+* Sentiment Analysis with Improved Adaboost and Transfer Learning Based on Gaussian Process (ICCCS 2017)
 
-* [Cross-Domain Sentiment Classification via a Bifurcated-LSTM (PAKDD 2018)]()
+* Negative transfer detection in transductive transfer learning (Journal 2018)]
+
+* Multinomial Adversarial Networks for Multi-Domain Text Classification (NAACL-HLT 2018)
+
+* Cross-Domain Sentiment Classification with Target Domain Specific Information (ACL 2018)
+
+* Cross-Domain Sentiment Classification via a Bifurcated-LSTM (PAKDD 2018)
 
 ### Image
 
-* [Asymmetric Transfer Learning with Deep Gaussian Processes (ICML 2015)]()
+* Asymmetric Transfer Learning with Deep Gaussian Processes (ICML 2015)
 
+* Unsupervised Domain Adaptation with Residual Transfer Networks (NIPS 2016)
 
-* [Residual Parameter Transfer for Deep Domain Adaptation (2017)]()
+* Unpaired Image-to-Image Translation Using Cycle-Consistent Adversarial Networks (ICCV 2017)]
 
-* [Adversarial Discriminative Domain Adaptation (CVPR 2017)]()
+* Residual Parameter Transfer for Deep Domain Adaptation (2017)
 
-* [Generate To Adapt: Aligning Domains using Generative Adversarial Networks (2017)]()
+* Adversarial Discriminative Domain Adaptation (CVPR 2017)
 
-* [Unsupervised Domain Adaptation with Adversarial Residual Transform Networks (2018)]()
+* Generate To Adapt: Aligning Domains using Generative Adversarial Networks (2017)
+
+* Unsupervised Domain Adaptation with Adversarial Residual Transform Networks (2018)
+
+## Others
+
+* LINE: Large-scale Information Network Embedding (WWW 2015)
+
+* Anyone Can Become a Troll: Causes of Trolling Behavior in Online Discussions (CSCW 2017)
