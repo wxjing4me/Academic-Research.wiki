@@ -116,6 +116,8 @@
 
 ## Others
 
+* Deep Residual Learning for Image Recognition (CVPR 2016) [[pdf]](https://arxiv.org/pdf/1512.03385.pdf) [[note]]()
+
 * LINE: Large-scale Information Network Embedding (WWW 2015) [[pdf]](http://delivery.acm.org/10.1145/2750000/2741093/p1067-tang.pdf?ip=218.106.145.21&id=2741093&acc=ACTIVE%20SERVICE&key=BF85BBA5741FDC6E%2EEAA40C3B7F958C2C%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1534408490_de1f00544ebf05d50d8313d8ae393a39) [[note]]()
 
 * Anyone Can Become a Troll: Causes of Trolling Behavior in Online Discussions (CSCW 2017) [[pdf]](http://delivery.acm.org/10.1145/3000000/2998213/p1217-cheng.pdf?ip=218.106.145.21&id=2998213&acc=ACTIVE%20SERVICE&key=BF85BBA5741FDC6E%2EEAA40C3B7F958C2C%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1534408672_696f035d46a821b0d41b779ec20ddd68) [[note]]()
