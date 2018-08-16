@@ -90,6 +90,8 @@
 
 * Cross-Domain Sentiment Classification via a Bifurcated-LSTM (PAKDD 2018) [[pdf]]() [[note]]()
 
+* Unsupervised Domain Adaptation with Adversarial Residual Transform Networks (2018) [[pdf]](https://arxiv.org/pdf/1804.09578.pdf) [[note]]()
+
 ### Cross-Domain Image Classification
 
 * Asymmetric Transfer Learning with Deep Gaussian Processes (ICML 2015) [[pdf]]() [[note]]()
@@ -106,7 +108,6 @@
 
 * Stacked Generative Adversarial Networks (CVPR 2017) [[pdf]](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8099685&tag=1) [[note]]()
 
-* Unsupervised Domain Adaptation with Adversarial Residual Transform Networks (2018) [[pdf]](https://arxiv.org/pdf/1804.09578.pdf) [[note]]()
 
 ## Others
 
