@@ -82,7 +82,7 @@
 
 * Sentiment Analysis with Improved Adaboost and Transfer Learning Based on Gaussian Process (ICCCS 2017) [[pdf]](https://link.springer.com/content/pdf/10.1007%2F978-3-319-68542-7.pdf) [[note]]()
 
-* Deep Transfer Learning for Social Media Cross-Domain Sentiment Classification (SMP 2017) [[pdf]](https://link.springer.com/chapter/10.1007%2F978-981-10-6805-8_19) [[note]]()
+* Deep Transfer Learning for Social Media Cross-Domain Sentiment Classification (SMP 2017) [[pdf]](https://link.springer.com/content/pdf/10.1007%2F978-981-10-6805-8_19.pdf) [[note]]()
 
 * Negative Transfer Detection in Transductive Transfer Learning (Journal 2018) [[pdf]](https://link.springer.com/content/pdf/10.1007%2Fs13042-016-0634-8.pdf) [[note]]()
 
