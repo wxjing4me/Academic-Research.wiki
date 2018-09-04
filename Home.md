@@ -42,6 +42,8 @@
 
 * Learning Structured Representation for Text Classification via Reinforcement Learning (AAAI 2018) [[pdf]](https://www.aaai.org/ocs/index.php/AAAI/AAAI18/paper/view/16537/16174) [[note]]()
 
+* A Transfer Learning Based Hierarchical Attention Neural Network for Sentiment Classification (DMBD 2018) [[pdf]](https://link.springer.com/content/pdf/10.1007%2F978-3-319-93803-5_36.pdf) [[note]]()
+
 ## Aspect Level Sentiment Classification
 
 * Aspect Level Sentiment Classification with Deep Memory Network (EMNLP 2016) [[pdf]](http://aclweb.org/anthology/D/D16/D16-1021.pdf) [[note]]()
@@ -61,6 +63,8 @@
 * Asymmetric Heterogeneous Transfer Learning: A Survey (DATA 2017) [[pdf]](http://www.scitepress.org/DigitalLibrary/Link.aspx?doi=10.5220%2f0006396700170027) [[note]]()
 
 ### Cross-Domain Sentiment Classification
+
+* Domain Adaptation with Structural Correspondence Learning (EMNLP 2006) [[pdf]](http://www.aclweb.org/anthology/W06-1615) [[note]]()
 
 * Boosting for Transfer Learning (ICML 2007) [[pdf]](http://delivery.acm.org/10.1145/1280000/1273521/p193-dai.pdf?ip=218.106.145.21&id=1273521&acc=ACTIVE%20SERVICE&key=BF85BBA5741FDC6E%2EEAA40C3B7F958C2C%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1534407966_3695b898146f58c96f7890359e7e58bf) [[note]]()
 
